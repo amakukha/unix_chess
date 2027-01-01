@@ -1,3 +1,5 @@
+<img src="icon/unix-chess-240.png" width="120" alt="A chess knight on the screen of an old computer">
+
 # Unix chess
 
 This repository contains Ken Thompson's chess program from Version 7 Unix (1979)
@@ -11,6 +13,7 @@ port runs on any Unix-like system and plays exactly the same moves.
 unix_chess/
 ├── ABOUT.md         article: the algorithms, the opening book, the history
 ├── build.sh         compiles the port
+├── icon/            icon of the engine for graphical chess programs
 ├── src/
 │   ├── chess.c      the port: the whole program in a single C99 file
 │   └── uci.c        lets graphical chess programs use the port as an engine
