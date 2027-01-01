@@ -5,14 +5,23 @@ and its faithful port to modern C. The original was written for the PDP-11 in a
 mix of early C and assembly language, so today it only runs in an emulator. The
 port runs on any Unix-like system and plays exactly the same moves.
 
- - `src/chess.c` is the port: a single C99 file without any assembly.
- - `orig/chess/` holds the original sources.
- - `orig/book` is the compiled opening book which both programs read, and
-   `orig/chess_book/` holds the text files it was made from.
- - `ABOUT.md` is an article about the program: its algorithms, the opening
-   book, and its history.
- - `test/` holds recorded games which are used to check that the port behaves
-   like the original.
+## Structure
+
+```
+unix_chess/
+├── ABOUT.md         article: the algorithms, the opening book, the history
+├── build.sh         compiles the port
+├── src/
+│   └── chess.c      the port: the whole program in a single C99 file
+├── test/            recorded games, to check that the port plays like the original
+└── orig/
+    ├── chess/       original sources from Version 7 Unix
+    ├── chess_book/  text files from which the opening book was made
+    └── book         compiled opening book, used by the original and by the port
+```
+
+To learn how the program works and where it came from, read
+[About Ken Thompson's Unix chess](ABOUT.md).
 
 ## Playing
 
