@@ -104,3 +104,4 @@ them by the original PDP-11 compiler. It is the book from V6 with 25 more moves.
 - add V7 image to the [PyPDP11](https://github.com/amakukha/PyPDP11) project
 - implement modern chess engine protocol
 - evaluate the strength of the chess engine
+- restore the V6 version from the binary
