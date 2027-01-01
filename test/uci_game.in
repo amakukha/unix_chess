@@ -1,0 +1,19 @@
+uci
+isready
+ucinewgame
+position startpos
+go
+position startpos moves e2e4 c7c5
+go
+position startpos moves e2e4 c7c5 g1f3 h7h6 d2d4
+go
+position fen 4k3/8/8/8/3pP3/8/8/4K3 b - e3 0 10
+go
+position fen 8/P6k/8/8/8/8/8/K7 w - - 0 50
+go
+position fen 6k1/5ppp/8/8/8/8/8/R3K3 w Q - 0 1
+go
+position fen 4k3/8/8/8/8/8/p7/4K3 b - - 0 1 moves a2a1n e1d2
+go
+position startpos moves e2e5
+quit

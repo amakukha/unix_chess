@@ -12,7 +12,8 @@ unix_chess/
 ├── ABOUT.md         article: the algorithms, the opening book, the history
 ├── build.sh         compiles the port
 ├── src/
-│   └── chess.c      the port: the whole program in a single C99 file
+│   ├── chess.c      the port: the whole program in a single C99 file
+│   └── uci.c        lets graphical chess programs use the port as an engine
 ├── test/            recorded games, to check that the port plays like the original
 └── orig/
     ├── chess/       original sources from Version 7 Unix
@@ -44,6 +45,16 @@ The build script also creates `chess-pio`, a version with the second user interf
 found among the original sources (`pio.c`). It spells everything out in words. The
 original makefile doesn't use it.
 
+## Playing with a graphical board
+
+The build script also creates `chess-uci`, which speaks UCI, the common language of chess
+engines. Add this file as an engine to any graphical chess program that supports UCI, e.g.,
+[En Croissant](https://encroissant.org) or [Banksia GUI](https://banksiagui.com).
+
+It chooses the same moves as `chess`. The limits of time and depth set in the graphical
+program are ignored, because the original has nothing like that, but it answers almost
+instantly anyway.
+
 ## How faithful is it?
 
 Everything that influences the choice of a move is kept: the order in which moves
@@ -66,7 +77,8 @@ The program `orig/chess` was compiled with the original V7 compiler and assemble
 running in the [Apout](https://github.com/DoctorWkt/Apout) PDP-11 simulator. It
 was then given the same input as the port, and the output was compared. Many of
 the games use the `test` command, which prints every evaluation term for every
-move considered. Files `test/*.out` were produced by that original program:
+move considered. Files `test/*.out` were produced by that original program, except for
+`test/uci_*.out`:
 
     ./test/run_tests.sh
 
@@ -102,6 +114,5 @@ them by the original PDP-11 compiler. It is the book from V6 with 25 more moves.
 ## Plans
 
 - add V7 image to the [PyPDP11](https://github.com/amakukha/PyPDP11) project
-- implement modern chess engine protocol
 - evaluate the strength of the chess engine
 - restore the V6 version from the binary

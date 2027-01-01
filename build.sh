@@ -12,3 +12,6 @@ ${CC:-cc} $flags -DBOOK="\"$book\"" -o chess src/chess.c
 
 # The same engine with the alternative user interface from pio.c
 ${CC:-cc} $flags -DPIO -DBOOK="\"$book\"" -o chess-pio src/chess.c
+
+# The same engine for graphical chess programs, see src/uci.c
+${CC:-cc} $flags -DBOOK="\"$book\"" -o chess-uci src/uci.c

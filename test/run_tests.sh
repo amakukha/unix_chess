@@ -1,6 +1,7 @@
 #!/bin/bash
 # Replays the games from *.in and compares everything the program prints with
-# *.out, which was printed by the original program. See README.md.
+# *.out, which was printed by the original program. See README.md. The exception
+# is uci_*.out: the original has no UCI, so these were printed by the port.
 
 root="$(cd "$(dirname "$0")/.." && pwd)"
 export CHESS_BOOK="$root/orig/book"
@@ -14,6 +15,7 @@ for input in "$root"/test/*.in; do
     name="$(basename "$input" .in)"
     case "$name" in
         pio_*)  program="$root/chess-pio" ;;
+        uci_*)  program="$root/chess-uci" ;;
         *)      program="$root/chess" ;;
     esac
     total=$((total+1))

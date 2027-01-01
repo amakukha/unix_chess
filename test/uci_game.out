@@ -1,0 +1,19 @@
+id name Unix chess (V7)
+id author Ken Thompson
+uciok
+readyok
+info string book
+bestmove e2e4
+info string book
+bestmove g1f3
+info depth 3 score cp 0 pv e7e6
+bestmove e7e6
+info depth 3 score cp 0 pv d4e3
+bestmove d4e3
+info depth 3 score cp 800 pv a7a8q
+bestmove a7a8q
+info string forced mate
+bestmove a1a8
+info depth 3 score cp 300 pv a1b3
+bestmove a1b3
+info string illegal move e2e5
