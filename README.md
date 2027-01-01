@@ -1,11 +1,97 @@
 # Unix chess
-Attempted C99 port of Ken Thompson's chess program (1979).
 
-## Work in progress
-TODO:
-- [DONE] copy the sources and the book to this repo
-- compile the sources in a PDP-11 simulator
-  - add V7 image to the [PyPDP11](https://github.com/amakukha/PyPDP11) project
-- [IN PROGRESS] translate sources from K&R C and PDP-11 assembly to C99
+This repository contains Ken Thompson's chess program from Version 7 Unix (1979)
+and its faithful port to modern C. The original was written for the PDP-11 in a
+mix of early C and assembly language, so today it only runs in an emulator. The
+port runs on any Unix-like system and plays exactly the same moves.
+
+ - `src/chess.c` is the port: a single C99 file without any assembly.
+ - `orig/chess/` holds the original sources.
+ - `orig/book` is the compiled opening book which both programs read, and
+   `orig/chess_book/` holds the text files it was made from.
+ - `ABOUT.md` is an article about the program: its algorithms, the opening
+   book, and its history.
+ - `test/` holds recorded games which are used to check that the port behaves
+   like the original.
+
+## Playing
+
+    ./build.sh
+    ./chess
+
+Type `alg` to use algebraic notation (`e2e4`), otherwise moves are written in the
+descriptive notation (`p/k2-k4` or `p/k4`). Type `first` to let the program play
+White. An empty line prints the board, where White pieces are in lowercase. Other
+commands are `score`, `hint`, `remove`, `repeat`, `clock`, `save`, `restore`,
+`setup`, `manual`, `test`, `resign` and `exit`.
+
+Two quirks come from the original. Capturing en passant is entered as a move onto
+the captured pawn, e.g., `e5d5`. Pawns can be promoted only to queens.
+
+The path to the opening book is set during compilation. The environment variable
+`CHESS_BOOK` overrides it (an empty value turns the book off).
+
+The build script also creates `chess-pio`, a version with the second user interface
+found among the original sources (`pio.c`). It spells everything out in words. The
+original makefile doesn't use it.
+
+## How faithful is it?
+
+Everything that influences the choice of a move is kept: the order in which moves
+are generated, the unstable sorting algorithm, the evaluation, and the bugs. For
+example, one of the eight knight directions is missing in `ctrl.s`, so it is
+missing in the port too. Another example: if the program announces "Forced mate"
+and you escape by taking moves back, it may start playing for the wrong side. Such
+places are commented in the code. Intentional differences are marked with `PORT:`;
+they concern overflowing buffers, truncated files, and pawns standing on their last
+rank after `setup`.
+
+The original keeps almost everything in 16-bit words. The port uses the smallest
+suitable types for the board, several other tables, and the stack of made moves, to
+make it easier to port the program to microcontrollers, such as ATtiny. The sizes of
+the two largest buffers, `LMBUF_SIZE` and `AMBUF_SIZE`, can be reduced during
+compilation. This doesn't affect the moves played, as long as the buffers are large
+enough.
+
+The program `orig/chess` was compiled with the original V7 compiler and assembler,
+running in the [Apout](https://github.com/DoctorWkt/Apout) PDP-11 simulator. It
+was then given the same input as the port, and the output was compared. Many of
+the games use the `test` command, which prints every evaluation term for every
+move considered. Files `test/*.out` were produced by that original program:
+
+    ./test/run_tests.sh
+
+In the games `test/v7_not_v6_*`, the older version of the program from V6 chooses
+different moves, so they check that the port plays like V7.
+
+Notes for reproducing this:
+
+ - Apout (as of version 2.4) divides negative numbers incorrectly on 64-bit
+   machines, because `s_long` in `branch.c` is declared as `long` instead of
+   `int32_t`. This has to be fixed first.
+ - The line `setbuf(stdout, 0);` was added to `init.c`. Without it, the output of
+   `printf` and `putchar` comes in a different order when it is not a terminal.
+
+## Where the sources come from
+
+Files in `orig/chess` are identical to `/usr/src/games/chess` of Version 7 Unix for
+the PDP-11. The V6 distribution included only a binary, but sources from the V6
+era (1977) survived on two tapes in the
+[Unix Archive](https://www.tuhs.org/Archive/):
+`Applications/Usenix_77/ug091377.tar.gz` (directory `3/ken/chess`) and
+`Applications/Spencer_Tapes/unsw3.tar.gz` (directory `usr/source/chess`). Their
+playing logic is the same as in V7.
+
+The binary included in V6 itself is an older version of the program. In tests, it
+often chose different moves. It also prints the time spent after every move, and has
+no `setup`, `alg` and `test` commands.
+
+The sources of the opening book are from the same tapes. `orig/book` was compiled from
+them by the original PDP-11 compiler. It is the book from V6 with 25 more moves. See
+[the article](ABOUT.md#versions-of-the-book) for details.
+
+## Plans
+
+- add V7 image to the [PyPDP11](https://github.com/amakukha/PyPDP11) project
 - implement modern chess engine protocol
 - evaluate the strength of the chess engine

@@ -1,0 +1,38 @@
+Chess
+1. h2h3
+
+1. ... e7e5
+2. g2g4
+2. ... d7d5
+3. g1f3
+3. ... b8c6
+4. b1a3
+4. ... f8c5
+5. b2b3
+5. ... g8f6
+6. f3g1
+6. ... e8g8
+7. d2d3
+7. ... c5b4
+8. c1d2
+8. ... b4a3
+8  R * B Q - R K *
+7  P P P - * P P P
+6  - * N * - N - *
+5  * - * P P - * -
+4  - * - * - * p *
+3  B p * p * - * p
+2  p * p b p p - *
+1  r - * q k b n r
+
+   a b c d e f g h
+
+ 1. h2h3            e7e5
+ 2. g2g4            d7d5
+ 3. g1f3            b8c6
+ 4. b1a3            f8c5
+ 5. b2b3            g8f6
+ 6. f3g1            e8g8
+ 7. d2d3            c5b4
+ 8. c1d2            b4a3
+

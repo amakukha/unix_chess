@@ -1,0 +1,36 @@
+Chess
+Setup successful
+8  - * - * - * - *
+7  p - * P * - * K
+6  - * - * - * - *
+5  * - * - p - * -
+4  - * - * - P - *
+3  * - * - * - * -
+2  - * - * - * p *
+1  k - * - * - * -
+
+   q q q q k k k k
+   r n b     b n r
+1. p/qr7-qr8(q)
+1. ... p/q2-q4
+2. p/k5xp/q5ep
+2. ... k/kr2-kr3
+3. p/kn2-kn4
+3. ... p/kb5xp/kn5ep
+4. q/qr8-kr8+
+1  - * - * - * - q
+2  * - * - * - * -
+3  - * - p - * - K
+4  * - * - * - * -
+5  - * - * - * - *
+6  * - * - * - P -
+7  - * - * - * - *
+8  k - * - * - * -
+
+   q q q q k k k k
+   r n b     b n r
+
+ 1. p/qr7-qr8(q)    p/q2-q4
+ 2. p/k5xp/q5ep     k/kr2-kr3
+ 3. p/kn2-kn4       p/kb5xp/kn5ep
+ 4. q/qr8-kr8+

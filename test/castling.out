@@ -1,0 +1,107 @@
+Chess
+Illegal move
+Illegal move
+1. n/kn1-kb3
+1. ... n/kn1-kb3
+
+Illegal move
+Illegal move
+Illegal move
+Illegal move
+8  R N B Q K B - R
+7  P P P P P P P P
+6  - * - * - N - *
+5  * - * - * - * -
+4  - * - * - * - *
+3  * - * - * n * -
+2  p p p p p p p p
+1  r n b q k b * r
+
+   q q q q k k k k
+   r n b     b n r
+
+ 1. n/kn1-kb3       n/kn1-kb3
+
+
+
+Setup successful
+1. o-o-o
+Illegal move
+1  R * - * K * - R
+2  P P P - * P P P
+3  - * - * - * - *
+4  * - * - * - * -
+5  - * - * - * - *
+6  * - * - * - * -
+7  p p p * - p p p
+8  * - k r * - * r
+
+   q q q q k k k k
+   r n b     b n r
+
+ 1. o-o-o
+Setup successful
+   6    0   40    0    0    0 =  46     -1 o-o-o
+   0    0   40    0    0    0 =  40     -1 o-o
+   6    0   20    0    0    0 =  26      0 r/qr1-q1
+   2    0   20    0    0    0 =  22      0 p/qr2-qr4
+   2    0   20    0    0    0 =  22      0 p/kr2-kr4
+   1    0   20    0    0    0 =  21      0 p/qn2-qn4
+   1    0   20    0    0    0 =  21      0 p/kn2-kn4
+   1    0   20    0    0    0 =  21      0 p/kb2-kb4
+   0    0   20    0    0    0 =  20      0 r/qr1-qn1
+   0    0   20    0    0    0 =  20      0 r/qr1-qb1
+   0    0   20    0    0    0 =  20      0 r/kr1-kn1
+   0    0   20    0    0    0 =  20      0 p/kr2-kr3
+   0    0   20    0    0    0 =  20      0 p/qr2-qr3
+   0    0   20    0    0    0 =  20      0 p/qb2-qb4
+   0    0   20    0    0    0 =  20      0 p/kb2-kb3
+  -1    0   20    0    0    0 =  19      0 p/kn2-kn3
+  -1    0   20    0    0    0 =  19      0 p/qb2-qb3
+  -1    0   20    0    0    0 =  19      0 r/kr1-kb1
+  -1    0   20    0    0    0 =  19      0 p/qn2-qn3
+  10    0    0    0    0    0 =  10      0 k/k1-k2
+  10    0    0    0    0    0 =  10      0 k/k1-q2
+   0    0    0    0    0    0 =   0      0 k/k1-q1
+  -1    0    0    0    0    0 =  -1      0 k/k1-kb1
+o-o-o -1
+1. k/k1-q2
+  -5    0   40    0  -38    0 =  -3      1 o-o-o+
+  -5    0   20    0  -38    0 = -23      0 r/qr1-q1+
+  -8    0   20    0  -42    0 = -30      0 p/qr2-qr4
+  -8    0   20    0  -42    0 = -30      0 p/kr2-kr4
+  -9    0   20    0  -42    0 = -31      0 p/qn2-qn4
+  -9    0   20    0  -42    0 = -31      0 p/kn2-kn4
+  -9    0   20    0  -42    0 = -31      0 p/kb2-kb4
+ -10    0   20    0  -42    0 = -32      0 p/kb2-kb3
+ -10    0   20    0  -42    0 = -32      0 r/kr1-kn1
+ -10    0   20    0  -42    0 = -32      0 p/qb2-qb4
+ -10    0   20    0  -42    0 = -32      0 p/kr2-kr3
+ -10    0   20    0  -42    0 = -32      0 r/qr1-qn1
+ -10    0   20    0  -42    0 = -32      0 p/qr2-qr3
+ -10    0   20    0  -42    0 = -32      0 r/qr1-qb1
+ -11    0   20    0  -42    0 = -33      0 p/qn2-qn3
+ -11    0   20    0  -42    0 = -33      0 r/kr1-kb1
+ -11    0   20    0  -42    0 = -33      0 p/kn2-kn3
+ -11    0   20    0  -42    0 = -33      0 p/qb2-qb3
+   0    0    0    0  -42    0 = -42      0 k/k1-q2
+   0    0    0    0  -42    0 = -42      0 k/k1-k2
+ -10    0    0    0  -42    0 = -52      0 k/k1-q1
+ -10    0    0    0  -42    0 = -52      1 o-o
+ -11    0    0    0  -42    0 = -53      0 k/k1-kb1
+1. ... o-o-o+
+Illegal move
+8  - * K R - * - R
+7  P P P - * P P P
+6  - * - * - * - *
+5  * - * - * - * -
+4  - * - * - * - *
+3  * - * - * - * -
+2  p p p k - p p p
+1  r - * - * - * r
+
+   q q q q k k k k
+   r n b     b n r
+
+ 1. k/k1-q2         o-o-o+
+

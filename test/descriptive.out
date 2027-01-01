@@ -1,0 +1,54 @@
+Chess
+Illegal move
+Illegal move
+1. n/kn1-kb3
+1. ... n/qn1-qb3
+8  R * B Q K B N R
+7  P P P P P P P P
+6  - * N * - * - *
+5  * - * - * - * -
+4  - * - * - * - *
+3  * - * - * n * -
+2  p p p p p p p p
+1  r n b q k b * r
+
+   q q q q k k k k
+   r n b     b n r
+2. n/qn1-qb3
+
+2. ... p/k2-k4
+
+ 1. n/kn1-kb3       n/qn1-qb3
+ 2. n/qn1-qb3       p/k2-k4
+
+Illegal move
+Illegal move
+Illegal move
+Illegal move
+3. n/kb3xp/k5
+3. ... n/qb3xn/k4
+Illegal move
+p/q2-q4 200
+Illegal move
+Illegal move
+3. ... n/qb3xn/k4
+white: 0:00
+black: 0:00
+white: 0:00
+black: 0:00
+eh?
+8  R * B Q K B N R
+7  P P P P * P P P
+6  - * N * - * - *
+5  * - * - P - * -
+4  - * - * - * - *
+3  * - n - * n * -
+2  p p p p p p p p
+1  r - b q k b * r
+
+   q q q q k k k k
+   r n b     b n r
+
+ 1. n/kn1-kb3       n/qn1-qb3
+ 2. n/qn1-qb3       p/k2-k4
+

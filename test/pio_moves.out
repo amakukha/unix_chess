@@ -1,0 +1,275 @@
+Chess
+one
+...
+pawn
+at
+king
+two
+to
+king
+four
+...
+one
+...
+pawn
+at
+king
+two
+to
+king
+four
+...
+two
+...
+knight
+at
+king
+knight
+one
+to
+king
+bishop
+three
+...
+two
+...
+knight
+at
+queen
+knight
+one
+to
+queen
+bishop
+three
+...
+Illegal move
+black rook
+space
+black bishop
+black queen
+black king
+black bishop
+black knight
+black rook
+...
+end
+...
+black pawn
+black pawn
+black pawn
+black pawn
+space
+black pawn
+black pawn
+black pawn
+...
+end
+...
+space
+space
+black knight
+space
+space
+space
+space
+space
+...
+end
+...
+space
+space
+space
+space
+black pawn
+space
+space
+space
+...
+end
+...
+space
+space
+space
+space
+white pawn
+space
+space
+space
+...
+end
+...
+space
+space
+space
+space
+space
+white knight
+space
+space
+...
+end
+...
+white pawn
+white pawn
+white pawn
+white pawn
+space
+white pawn
+white pawn
+white pawn
+...
+end
+...
+white rook
+white knight
+white bishop
+white queen
+white king
+white bishop
+space
+white rook
+...
+end
+...
+one
+...
+pawn
+at
+king
+two
+to
+king
+four
+...
+pawn
+at
+king
+two
+to
+king
+four
+...
+two
+...
+knight
+at
+king
+knight
+one
+to
+king
+bishop
+three
+...
+knight
+at
+queen
+knight
+one
+to
+queen
+bishop
+three
+...
+the end
+two
+...
+knight
+at
+queen
+knight
+one
+to
+queen
+bishop
+three
+...
+black rook
+black knight
+black bishop
+black queen
+black king
+black bishop
+black knight
+black rook
+...
+end
+...
+black pawn
+black pawn
+black pawn
+black pawn
+space
+black pawn
+black pawn
+black pawn
+...
+end
+...
+space
+space
+space
+space
+space
+space
+space
+space
+...
+end
+...
+space
+space
+space
+space
+black pawn
+space
+space
+space
+...
+end
+...
+space
+space
+space
+space
+white pawn
+space
+space
+space
+...
+end
+...
+space
+space
+space
+space
+space
+space
+space
+space
+...
+end
+...
+white pawn
+white pawn
+white pawn
+white pawn
+space
+white pawn
+white pawn
+white pawn
+...
+end
+...
+white rook
+white knight
+white bishop
+white queen
+white king
+white bishop
+white knight
+white rook
+...
+end
+...

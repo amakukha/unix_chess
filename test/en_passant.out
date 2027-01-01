@@ -1,0 +1,56 @@
+Chess
+1. e2e4
+1. ... a7a6
+
+2. e4e5
+2. ... d7d5
+3. e5d5
+8  R N B Q K B N R
+7  * P P - P P P P
+6  P * - p - * - *
+5  * - * - * - * -
+4  - * - * - * - *
+3  * - * - * - * -
+2  p p p p - p p p
+1  r n b q k b n r
+
+   a b c d e f g h
+
+ 1. e2e4            a7a6
+ 2. e4e5            d7d5
+ 3. e5d5
+eh?
+3. ... h7h5
+4. d6c7
+4. ... h5h4
+5. g2g4
+5. ... h4g4
+8  R N B Q K B N R
+7  * P p - P P P -
+6  P * - * - * - *
+5  * - * - * - * -
+4  - * - * - * - *
+3  * - * - * - P -
+2  p p p p - p - p
+1  r n b q k b n r
+
+   a b c d e f g h
+6. c7b8
+8  R q B Q K B N R
+7  * P * - P P P -
+6  P * - * - * - *
+5  * - * - * - * -
+4  - * - * - * - *
+3  * - * - * - P -
+2  p p p p - p - p
+1  r n b q k b n r
+
+   a b c d e f g h
+6. c7b8
+
+ 1. e2e4            a7a6
+ 2. e4e5            d7d5
+ 3. e5d5            h7h5
+ 4. d6c7            h5h4
+ 5. g2g4            h4g4
+ 6. c7b8

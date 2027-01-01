@@ -1,0 +1,39 @@
+setup
+    K
+Q   P
+p
+   P
+   p P
+b   pp P
+
+ n  kb
+alg
+
+f1h3
+a3c1
+score
+c1e3
+e1d2
+d2e1
+e3c1
+c1h6
+h6g5
+score
+e1f1
+a6a7
+f1e1
+e1d1
+d1e1
+e1f1
+garbage
+f1e1
+e1d1
+d1e2
+e2f2
+f2g1
+g1f1
+f1e2
+hint
+e2d2
+a7a8
+score

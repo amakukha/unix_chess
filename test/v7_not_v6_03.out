@@ -1,0 +1,51 @@
+Chess
+1. g2g3
+1. ... e7e5
+2. b1c3
+
+2. ... d7d5
+3. h2h3
+3. ... b8c6
+4. c3d5
+4. ... d8d5
+5. g3g4
+5. ... d5h1
+6. d2d4
+6. ... h1g1
+7. d4e5
+7. ... c6e5
+8. c2c3
+8. ... f8c5
+9. d1d7
+9. ... c8d7
+10. h3h4
+10. ... c5f2
+11. e1d2
+11. ... g1f1
+12. h4h5
+Forced mate
+12. ... f2e1
+8  R * - * K * N R
+7  P P P B * P P P
+6  - * - * - * - *
+5  * - * - N - * p
+4  - * - * - * p *
+3  * - p - * - * -
+2  p p - k p * - *
+1  r - b - B Q * -
+
+   a b c d e f g h
+
+ 1. g2g3            e7e5
+ 2. b1c3            d7d5
+ 3. h2h3            b8c6
+ 4. c3d5            d8d5
+ 5. g3g4            d5h1
+ 6. d2d4            h1g1
+ 7. d4e5            c6e5
+ 8. c2c3            f8c5
+ 9. d1d7            c8d7
+10. h3h4            c5f2
+11. e1d2            g1f1
+12. h4h5            f2e1
+
